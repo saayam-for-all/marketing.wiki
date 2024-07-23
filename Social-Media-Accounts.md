@@ -1,0 +1,1 @@
+This page contains the details of all Saayam For All social media accounts - URLs, user id info and other details. Passwords SHOULD NOT be in this page. Passwords will be with Saayam For All admins/directors only.
