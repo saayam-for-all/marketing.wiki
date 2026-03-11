@@ -1,13 +1,13 @@
 # Welcome to the Marketing Team Wiki!
 
 ### Purpose
-This document serves as a structured record of our weekly meetings, including key discussions, attendees, decisions, and action items.
+This document serves as a structured record of the weekly meetings, including key discussions, attendees, decisions, and action items.
 
 ### Scope & Accessibility
 The minutes of each meeting will be documented here in the repository wiki for easy reference and collaboration.
 
 ### Meeting Schedule
-Team meetings are scheduled on Wednesday at 12 PM PST / 3 PM EST.
+Team meetings are scheduled on every Wednesday at 12 PM PST - Pacific Standard Time (USA)
 
 ---
 
