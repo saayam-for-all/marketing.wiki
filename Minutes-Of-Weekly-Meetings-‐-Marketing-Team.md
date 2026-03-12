@@ -9,9 +9,39 @@ The minutes of each meeting will be documented here in the repository wiki for e
 ### Meeting Schedule
 Team meetings are scheduled on every Wednesday at 12 PM PST - Pacific Standard Time (USA)
 
+
 ---
 
-## Meeting Date: March 4, 2025, 12 PM PST 
+## Meeting Date: March 11, 2025, 12:00 PM PST 
+
+### Meeting Lead
+Anusha Ibrampur
+
+### Attendees
+- Anusha Ibrampur
+- Saket Thorat
+- Dhruv Sati
+- Bhavya Chheda
+- Dhruvika Sejpal
+
+### Agenda
+- Access to logos, forms, and other marketing resources
+- Follow-up on Tarun’s collaborator onboarding
+- Update on current collaborator onboarding progress
+
+### Discussion Notes
+- Anusha reached out to Rashmi for access to logos, forms, and other required materials.
+- Saket reached out to Tarun and is still waiting to hear back from him.
+- The team shared an onboarding update that 4 collaborators are currently on board: 2 from Education, 1 from Food, and 1 from Healthcare.
+
+### Action Items
+- Anusha — Follow up with Rashmi regarding access to logos, forms, and related materials.
+- Saket — Follow up with Tarun and share any updates once he responds.
+- Team — Continue collaborator onboarding efforts and track progress across teams.
+
+---
+
+## Meeting Date: March 4, 2025, 12:00 PM PST 
 
 ### Meeting Lead
 Anusha Ibrampur
