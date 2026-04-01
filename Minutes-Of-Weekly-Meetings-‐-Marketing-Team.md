@@ -9,6 +9,43 @@ The minutes of each meeting will be documented here in the repository wiki for e
 ### Meeting Schedule
 Team meetings are scheduled on every Wednesday at 12 PM PST - Pacific Standard Time (USA)
 
+---
+
+## Meeting Date: March 18, 2025
+
+### Meeting Lead
+Anusha Ibrampur
+
+### Attendees
+- Anusha Ibrampur
+- Saket Thorat
+- Dhruv Sati
+- Bhavya Chheda
+- Dhruvika Sejpal
+
+Agenda
+- Access to logos, forms, and marketing resources
+- Follow-up on Tarun’s onboarding
+- Collaborator onboarding progress
+- Category division and outreach planning
+- Updates on WeChat and YouTube content
+
+Discussion Notes
+- Anusha reached out to Rashmi for access to logos, forms, and required materials. Collaborators cannot be onboarded without forms.
+- Saket contacted Tarun and is awaiting a response. Paperwork is expected to start next week.
+- The team shared that 4 collaborators are currently onboarded: 2 in Education, 1 in Food, and 1 in Healthcare.
+- Outreach will be divided into 6 categories, split between Bhavya and Dhruvika.
+- The team plans to reach 10 organizations weekly, with 3 follow-ups per organization.
+- Outreach is paused until Sunday while waiting for Sharanya’s update, expected Friday or Monday. The development team has been given a 48-hour timeline.
+- WeChat activities will be addressed by Tuesday.
+- Sugandha is working on the YouTube video.
+- Rashmi will share the onboarding link for testing before outreach resumes.
+
+Action Items
+- Anusha — Follow up with Rashmi and coordinate the development timeline.
+- Saket — Follow up with Tarun and share updates.
+- Bhavya & Dhruvika — Divide categories and begin weekly outreach planning.
+- Rashmi — Share and confirm a working onboarding link.
 
 ---
 
