@@ -11,7 +11,59 @@ Team meetings are scheduled on every Wednesday at 12 PM PST - Pacific Standard T
 
 ---
 
-## Meeting Date: March 18, 2025
+## Meeting Date: March 25, 2026, 12:00 PM PST 
+
+### Meeting Lead
+
+Anusha Ibrampur
+
+### Attendees
+
+* Anusha Ibrampur
+* Saket Thorat
+* Dhruv Sati
+* Bhavya Chheda
+* Dhruvika Sejpal
+
+### Agenda
+
+* Google Form testing and issue resolution
+* Data team coordination
+* Collaborator data collection process
+* Marketing team Slack onboarding
+* Marketing PM requirement
+* Saayam app testing
+* Tarun outreach update
+
+### Discussion Notes
+
+* The Google Form issue has been fixed, and the team was asked to test it with random data by end of day.
+* Any discrepancies found during testing should be reported to Rashmi.
+* The data team requested that Saket and Dhruv be added to the group.
+* Anusha met with Prachi to discuss testing the link.
+* Saket briefed Bhavya on the previous discussion with Prachi regarding the Google Form issue.
+* The team is considering a more robust alternative to the Google Form for collecting collaborator details.
+* Krishna Katta has created a Slack channel for Saayam, and Bhavya will lead onboarding the marketing team to Slack.
+* The marketing team currently does not have a PM, and this requirement needs to be communicated to Sharanya.
+* Bhavya and Dhruvika will update the meeting minutes.
+* The team was asked to sign up on the Saayam app and explore its features.
+* Tarun contacted Saket about a boot camp and said he would mention Saayam on a poster.
+* Saket noted that the organization may not be able to promote this on social media.
+
+### Action Items
+
+* Team — Test the Google Form and report any issues to Rashmi by end of day.
+* Data Team — Add Saket and Dhruv to the group.
+* Bhavya — Lead onboarding of the marketing team to the Saayam Slack channel.
+* Dhruvika — Inform Sharanya that the marketing team needs a PM.
+* Bhavya & Dhruvika — Update the MoMs.
+* Team — Sign up on the Saayam app and test its features.
+* Saket — Follow up with Tarun on the boot camp-related update.
+
+
+---
+
+## Meeting Date: March 18, 2026, 12:00 PM PST 
 
 ### Meeting Lead
 Anusha Ibrampur
@@ -49,7 +101,7 @@ Action Items
 
 ---
 
-## Meeting Date: March 11, 2025, 12:00 PM PST 
+## Meeting Date: March 11, 2026, 12:00 PM PST 
 
 ### Meeting Lead
 Anusha Ibrampur
@@ -78,7 +130,7 @@ Anusha Ibrampur
 
 ---
 
-## Meeting Date: March 4, 2025, 12:00 PM PST 
+## Meeting Date: March 4, 2026, 12:00 PM PST 
 
 ### Meeting Lead
 Anusha Ibrampur
