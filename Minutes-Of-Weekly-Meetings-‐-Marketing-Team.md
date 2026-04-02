@@ -11,44 +11,52 @@ Team meetings are scheduled on every Wednesday at 12 PM PST - Pacific Standard T
 
 ---
 
-Meeting Date: April 1, 2026
+# Meeting Date: April 1, 2026
 
-Meeting Lead  
+## Meeting Lead
 Anusha Ibrampur
 
-Attendees  
-Anusha Ibrampur  
-Saket Thorat  
-Dhruv Sati  
-Bhavya Chheda  
-Dhruvika Sejpal  
+## Attendees
+- Anusha Ibrampur
+- Saket Thorat
+- Dhruv Sati
+- Bhavya Chheda
+- Dhruvika Sejpal
 
-Agenda  
-Saayam website login reminder  
-Collaborator logos and production site update  
-Google Form link and data collection process  
-Need for a separate Project Manager  
-Category allocation and outreach plan  
+## Agenda
+- Saayam website login reminder
+- Collaborator logos and production site update
+- Google Form link and data collection process
+- Need for a separate Project Manager
+- Category allocation and outreach plan
 
-Discussion Notes  
-Team members were reminded to log into the Saayam website at least once and explore it.  
-Collaborators and their logos need to be reflected on the production site as well. The team will coordinate with Prachi, Sakib, and Rashmi on this.  
-The final Google Form link has been tested and is ready to share with collaborators. Existing collaborators will need to receive the updated link again.  
-Before sending it out widely, the team will confirm where the submitted data is being stored.  
-Dhruvika shared an update from the PM meeting regarding the team’s request for a dedicated Project Manager. Since the current team is already handling marketing and collaborator onboarding, Bhavya or Dhruvika will raise the need for a separate PM again in the next meeting.  
-The team discussed confusion in the shared org contacts document and agreed to wait for the updated version before taking further action.  
-The six categories were discussed and assigned as follows: Saket — Education, Bhavya — Food, Dhruv — Healthcare, Dhruvika — Clothes, Anusha — Housing, and General — On hold for now.  
-Team members will use the collaborator sheet to identify contacts, send outreach emails, and update the tracker accordingly.  
-Follow-ups are to be done 3 times, with roughly a 1-week gap between each attempt. If there is still no response, the collaborator can be marked inactive for now.  
-Each member should aim to reach out to at least 10 collaborators or organizations per week and track updates in the shared sheet.  
+## Discussion Notes
+- Team members were reminded to log into the Saayam website at least once and explore it.
+- Collaborators and their logos need to be reflected on the production site as well. The team will coordinate with Prachi, Sakib, and Rashmi on this.
+- The final Google Form link has been tested and is ready to share with collaborators.
+- Existing collaborators will need to receive the updated link again.
+- Before sending it out widely, the team will confirm where the submitted data is being stored.
+- Dhruvika shared an update from the PM meeting regarding the team’s request for a dedicated Project Manager.
+- Since the current team is already handling marketing and collaborator onboarding, Bhavya or Dhruvika will raise the need for a separate PM again in the next meeting.
+- The team discussed confusion in the shared org contacts document and agreed to wait for the updated version before taking further action.
+- The six categories were discussed and assigned as follows:
+  - Saket — Education
+  - Bhavya — Food
+  - Dhruv — Healthcare
+  - Dhruvika — Clothes
+  - Anusha — Housing
+  - General — On hold for now
+- Team members will use the collaborator sheet to identify contacts, send outreach emails, and update the tracker accordingly.
+- Follow-ups are to be done 3 times, with roughly 1 week gap between each attempt.
+- If there is still no response, the collaborator can be marked inactive for now.
+- Each member should aim to reach out to at least 10 collaborators/organizations per week and track updates in the shared sheet.
 
-Action Items  
-Anusha — Share the production site link and follow up on collaborator/logo visibility with relevant teams.  
-Saket & Dhruv — Resend the final Google Form link to existing collaborators.  
-Team — Confirm where form data is being stored before wider circulation.  
-Bhavya / Dhruvika — Raise the request for a separate Project Manager in the next PM meeting.  
-All Members — Begin outreach in assigned categories and maintain updates in the tracker with weekly follow-ups.
-
+## Action Items
+- **Anusha** — Share production site link and follow up on collaborator/logo visibility with relevant teams.
+- **Saket & Dhruv** — Resend the final Google Form link to existing collaborators.
+- **Team** — Confirm where form data is being stored before wider circulation.
+- **Bhavya / Dhruvika** — Raise the request for a separate Project Manager in the next PM meeting.
+- **All Members** — Begin outreach in assigned categories and maintain updates in the tracker with weekly follow-ups.
 ---
 
 ## Meeting Date: March 25, 2026, 12:00 PM PST 
