@@ -11,26 +11,26 @@ Team meetings are scheduled on every Wednesday at 12 PM PST - Pacific Standard T
 
 ---
 
-# Meeting Date: April 1, 2026
+## Meeting Date: April 1, 2026, 12:00 PM PST 
 
 ## Meeting Lead
 Anusha Ibrampur
 
-## Attendees
+### Attendees
 - Anusha Ibrampur
 - Saket Thorat
 - Dhruv Sati
 - Bhavya Chheda
 - Dhruvika Sejpal
 
-## Agenda
+### Agenda
 - Saayam website login reminder
 - Collaborator logos and production site update
 - Google Form link and data collection process
 - Need for a separate Project Manager
 - Category allocation and outreach plan
 
-## Discussion Notes
+### Discussion Notes
 - Team members were reminded to log into the Saayam website at least once and explore it.
 - Collaborators and their logos need to be reflected on the production site as well. The team will coordinate with Prachi, Sakib, and Rashmi on this.
 - The final Google Form link has been tested and is ready to share with collaborators.
@@ -51,12 +51,13 @@ Anusha Ibrampur
 - If there is still no response, the collaborator can be marked inactive for now.
 - Each member should aim to reach out to at least 10 collaborators/organizations per week and track updates in the shared sheet.
 
-## Action Items
+### Action Items
 - **Anusha** — Share production site link and follow up on collaborator/logo visibility with relevant teams.
 - **Saket & Dhruv** — Resend the final Google Form link to existing collaborators.
 - **Team** — Confirm where form data is being stored before wider circulation.
 - **Bhavya / Dhruvika** — Raise the request for a separate Project Manager in the next PM meeting.
 - **All Members** — Begin outreach in assigned categories and maintain updates in the tracker with weekly follow-ups.
+
 ---
 
 ## Meeting Date: March 25, 2026, 12:00 PM PST 
