@@ -14,87 +14,58 @@ Team meetings are scheduled on every Wednesday at 12 PM PST - Pacific Standard T
 ## Meeting Date: April 15, 2026, 12.00 PM PST
 
 ### Meeting Lead
-Anusha Ibrampur
+- Anusha Ibrampur
 
 ### Attendees
-Anusha Ibrampur
-Saket Thorat
-Dhruv Sati
-Bhavya Chheda
+- Anusha Ibrampur
+- Saket Thorat
+- Dhruv Sati
+- Bhavya Chheda
 
 ### Agenda
-Marketing team project management structure
-Collaborator tracking by help category
-Google Analytics and regional engagement
-YouTube/Reels/TikTok content distribution
-Social media channel follower tracking
-Kanban board and task visibility
-Google Form/data storage clarification
-Upcoming meeting participation and visibility
+- Marketing team project management structure
+- Collaborator tracking by help category
+- Google Analytics and regional engagement
+- YouTube/Reels/TikTok content distribution
+- Social media channel follower tracking
+- Kanban board and task visibility
+- Google Form/data storage clarification
+- Upcoming meeting participation and visibility
 
 ### Discussion Notes
-The team discussed that the marketing team is currently handling both marketing strategy and project management work, which is becoming difficult to manage.
-
-Anusha explained that Rao has asked the team to prioritize getting more collaborators and also create a data sheet showing collaborators by help category.
-
-The data sheet should show how many collaborators are available in each help category so the team can identify categories with fewer or no collaborators and focus outreach accordingly.
-
-The team discussed the need to review Google Analytics, especially state-wise website views and contributions, with a focus on why East Coast engagement is low despite many team members being based there.
-
-The team discussed the YouTube video initiative and agreed that marketing members need to support distribution of videos and reels on platforms such as TikTok, Instagram, and other social media channels.
-
-For platforms that do not allow long videos, the team will share video links instead.
-
-The team noted that social media channel links should be circulated more actively so volunteers can follow the pages and increase engagement.
-
-A separate tracker is needed to monitor follower counts and social media traction across platforms.
-
-The team discussed that Kanban board updates are becoming important across the organization, and marketing work should also be reflected there.
-
-A dedicated Project Manager is needed to create and manage marketing tasks, assign responsibilities, track weekly updates, update priorities, and ensure work is visible on the Kanban board.
-
-Anusha emphasized that current marketing members joined as project managers but are primarily working on marketing, collaborations, and outreach, so handling both roles is too much.
-
-Bhavya agreed to ask Dhruvika to firmly raise the need for a dedicated marketing PM in the next Monday meeting.
-
-The team discussed collaborator logos and production site updates. The website now displays collaborator logos/information more attractively, and the team needs to add more details.
-
-The team needs clarity on where Google Form data is being stored. Since Prachi has left the organization and Sana is replacing her, the team will coordinate with Sakib and Sana.
-
-There is concern that if the same form is being reused, the data may still be going to Manoj, so this needs to be confirmed before wider sharing.
-
-Saket agreed to create a collaborator data sheet organized by help categories and include both current and previously onboarded organizations.
-
-Bhavya agreed to reach out to the new member, Rakibul, and help bring him onboard.
-
-Bhavya agreed to take ownership of TikTok, unless it becomes too much, in which case it can be reassigned to Dhruvika.
-
-Dhruv was asked to collect and share social media links along with current follower counts.
-
-The team agreed that each member should continue reaching out to around 10–15 collaborators/organizations weekly and follow up with previous contacts.
-
-Bhavya mentioned having SEO experience and offered to research ideas for improving website visibility and marketing impact.
-
-The team discussed the importance of attending Tuesday meetings so all marketing members are visible to Rao and the broader team.
+- The team discussed that the marketing team is currently handling both marketing strategy and project management work, which is becoming difficult to manage.
+- Anusha explained that Rao has asked the team to prioritize getting more collaborators and also create a data sheet showing collaborators by help category.
+- The data sheet should show how many collaborators are available in each help category so the team can identify categories with fewer or no collaborators and focus outreach accordingly.
+- The team discussed the need to review Google Analytics, especially state-wise website views and contributions, with a focus on why East Coast engagement is low despite many team members being based there.
+- The team discussed the YouTube video initiative and agreed that marketing members need to support distribution of videos and reels on platforms such as TikTok, Instagram, and other social media channels.
+- For platforms that do not allow long videos, the team will share video links instead.
+- The team noted that social media channel links should be circulated more actively so volunteers can follow the pages and increase engagement.
+- A separate tracker is needed to monitor follower counts and social media traction across platforms.
+- The team discussed that Kanban board updates are becoming important across the organization, and marketing work should also be reflected there.
+- A dedicated Project Manager is needed to create and manage marketing tasks, assign responsibilities, track weekly updates, update priorities, and ensure work is visible on the Kanban board.
+- Anusha emphasized that current marketing members joined as project managers but are primarily working on marketing, collaborations, and outreach, so handling both roles is too much.
+- Bhavya agreed to ask Dhruvika to firmly raise the need for a dedicated marketing PM in the next Monday meeting.
+- The team discussed collaborator logos and production site updates. The website now displays collaborator logos/information more attractively, and the team needs to add more details.
+- The team needs clarity on where Google Form data is being stored. Since Prachi has left the organization and Sana is replacing her, the team will coordinate with Sakib and Sana.
+- There is concern that if the same form is being reused, the data may still be going to Manoj, so this needs to be confirmed before wider sharing.
+- Saket agreed to create a collaborator data sheet organized by help categories and include both current and previously onboarded organizations.
+- Bhavya agreed to reach out to the new member, Rakibul, and help bring him onboard.
+- Bhavya agreed to take ownership of TikTok, unless it becomes too much, in which case it can be reassigned to Dhruvika.
+- Dhruv was asked to collect and share social media links along with current follower counts.
+- The team agreed that each member should continue reaching out to around 10–15 collaborators/organizations weekly and follow up with previous contacts.
+- Bhavya mentioned having SEO experience and offered to research ideas for improving website visibility and marketing impact.
+- The team discussed the importance of attending Tuesday meetings so all marketing members are visible to Rao and the broader team.
 
 ### Action Items
-Bhavya — Reach out to Rakibul and bring him onboard.
-
-Saket — Create a collaborator data sheet organized by help category, including existing and previously onboarded collaborators.
-
-All Members — Reach out to 10–15 collaborators/organizations weekly and update progress.
-
-Bhavya / Dhruvika — Raise the need for a dedicated marketing Project Manager in the next Monday PM meeting.
-
-Bhavya — Take ownership of TikTok posting, or coordinate with Dhruvika if needed.
-
-Dhruv — Collect and share all social media links and current follower counts.
-
-Team — Coordinate with Sakib and Sana to confirm where Google Form data is being stored.
-
-Team — Join the YouTube/creative content group and support video/reel distribution.
-
-All Members — Attend Tuesday meetings regularly and share marketing updates for visibility.
+- Bhavya — Reach out to Rakibul and bring him onboard.
+- Saket — Create a collaborator data sheet organized by help category, including existing and previously onboarded collaborators.
+- All Members — Reach out to 10–15 collaborators/organizations weekly and update progress.
+- Bhavya / Dhruvika — Raise the need for a dedicated marketing Project Manager in the next Monday PM meeting.
+- Bhavya — Take ownership of TikTok posting, or coordinate with Dhruvika if needed.
+- Dhruv — Collect and share all social media links and current follower counts.
+- Team — Coordinate with Sakib and Sana to confirm where Google Form data is being stored.
+- Team — Join the YouTube/creative content group and support video/reel distribution.
+- All Members — Attend Tuesday meetings regularly and share marketing updates for visibility.
 
 ---
 
